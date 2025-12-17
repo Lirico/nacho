@@ -1,0 +1,69 @@
+
+
+* {
+    margin: 0
+}
+
+/* 
+    FLEXBOX
+
+    Es un sistema de distribucion de elementos dentro de un 
+    container.
+    Para distribuir dichos elementos es necesario declarar
+    al contenedor padre como FLEX.
+
+    Una vez hecho esto se habilitan una serie de propiedades
+    que desprenden de FLEX.
+
+    - flex-direction (permite elegir la direccion del sistema)
+    - justify-content (permite alinear los elementos en el
+    eje X... cuidado cuando cambia la direccion, rota)
+    - align-items (permite alinear los elementos en el
+    eje Y... cuidado cuando cambia la direccion, rota)
+    - flex-wrap (permite a los elementos cambiar de fila
+    cuando ya no entran en el container)
+    - gap (permite generar una brecha o margen entre las cajas)
+    - align-self (permite alinear un elemento hijo diferente
+    a los demas hijos. Esta propiedad se coloca directamente
+    en el hijo que queremos que se comporte diferente a 
+    los demas.)
+*/
+
+
+/* .galeria {
+    width: 500px;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+.galeria > img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+}
+ */
+
+
+/* .container {
+    background-color: orange;
+    width: 500px;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+#dos {
+    color: blue;
+}
+.box {
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    color: red;
+} */
